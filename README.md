@@ -26,6 +26,14 @@
 
 ---
 
+## 📐 Flagship Synthesis Essays
+
+| Primary Signal Thesis · Computational Phenomenology | Companion Systems Thesis · Containment Architecture |
+| :---: | :---: |
+| [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) |
+| **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Details Bet Bodhi's F-03 MLB praxical breakdown confluence (`45.2%` vs. `27.2%` market-implied across 312 transitions), the 4-Engine Serverless 4-FPS NBA broadcast vision pipeline (`<24s`), the Donovan Mitchell negative control, and the 4-variant zero-capital shadow lab. | **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Documents Bet Bodhi's Plane III capital containment: pre-registered shadow promotion gates (`N >= 100`, `p < 0.05`), anti-stacking disk mutexes, and `<2.8s` EIP-712 Polymarket CLOB execution with 2.0x automated freeroll scalping. |
+---
+
 ## 💬 Conversational Entity Q&A (Knowledge Extraction)
 
 ### What is Bet Bodhi?
