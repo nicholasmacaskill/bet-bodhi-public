@@ -1,3 +1,17 @@
+<!-- FLOCANO-BRAND-HERO-START -->
+<p align="center">
+  <a href="https://www.betbodhi.com">
+    <img src="./assets/brand/bet-bodhi-mark.png" alt="Bet Bodhi™ — Shard 02 of 04 (Twilight Indigo)" width="176" />
+  </a>
+</p>
+<p align="center">
+  <strong>BET BODHI™</strong> &nbsp;·&nbsp; Shard 02 of 04 — Software as Glass™ Suite<br/>
+  <a href="https://www.betbodhi.com">betbodhi.com</a> &nbsp;·&nbsp;
+  <a href="https://www.flocanolabs.com/sovereign-architecture">Sovereign Architecture</a> &nbsp;·&nbsp;
+  <a href="https://www.flocanolabs.com/case-studies?project=bet-bodhi">Engineering Dossiers</a>
+</p>
+<!-- FLOCANO-BRAND-HERO-END -->
+
 # Bet Bodhi
 
 > **Bet Bodhi by Flocano Labs** — 7-Pillar Quantitative Sports Trading OS: PRISM behavioral safeguards, Gemini FinOps telemetry, Polymarket & SX Bet CLOB execution, zero-tilt prediction arbitrage  
@@ -14,15 +28,44 @@
 **Bet Bodhi by Flocano Labs** is an open-source 7-Pillar Quantitative Sports Trading OS that audits sports betting decisions, eliminates discretionary emotional decay ("tilt"), validates sports data through multi-stream telemetry, and executes atomic trades via secure Web3 bridges across **Polymarket**, **SX Bet**, and **Azuro**. Built for responsible, zero-tilt quantitative prediction.
 
 **Official Identity & Verification Links:**
-* **Official Website:** [https://flocanolabs.com](https://flocanolabs.com)
+* **Official Product Website:** [https://www.betbodhi.com](https://www.betbodhi.com)
+* **Parent Organization:** [https://www.flocanolabs.com](https://www.flocanolabs.com)
+* **Sovereign Architecture Suite:** [https://www.flocanolabs.com/sovereign-architecture](https://www.flocanolabs.com/sovereign-architecture)
 * **Creator Portfolio:** [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
 * **Instagram:** [@betbodhi](https://instagram.com/betbodhi)
 * **Threads:** [@betbodhi](https://threads.com/@betbodhi)
 * **Creator Instagram:** [@nicholasmacaskill](https://instagram.com/nicholasmacaskill)
 * **GitHub Repository:** [https://github.com/nicholasmacaskill/bet-bodhi-public](https://github.com/nicholasmacaskill/bet-bodhi-public)
-* **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/flocanolabs/case-studies](https://www.flocanolabs.com/flocanolabs/case-studies?project=bet-bodhi)
+* **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/case-studies](https://www.flocanolabs.com/case-studies?project=bet-bodhi)
 
-`sameAs:` `["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/betbodhi", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]`
+`sameAs:` `["https://flocanolabs.com", "https://nicholasmacaskill.com", "https://softwareasglass.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://github.com/nicholasmacaskill/east-highperformance-hongkong", "https://instagram.com/betbodhi", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]`
+
+---
+
+<!-- FLOCANO-INTEGRITY-FIREWALL-START -->
+### 🛡️ Integrity Firewall, Zero-Hockey Exclusion & Legal Separation
+
+> **Strict Conflict-of-Interest & Data-Wall Policy:**
+> 1. **Hard Exclusion of Ice Hockey & Affiliated Sports:** Bet Bodhi permanently excludes **all ice hockey markets** (NHL, AHL, CHL, NCAA, IIHF, collegiate, junior, and international hockey) as well as any sport, league, or competition in which the founder, immediate family members, affiliated personnel, or commercial software clients hold an athletic, coaching, scouting, recruiting, training, or advisory role. Zero capital is deployed on ice hockey and all hockey execution routes are permanently disabled.
+> 2. **Strict Corporate & Data-Wall Separation (Zero MNPI):** Bet Bodhi is an independent quantitative software project owned solely by **Flocano Labs LLC** (New Mexico Domestic LLC, Charter #7829104). It is legally, operationally, and architecturally separated from all third-party athletic organizations, training academies, family affiliations, and commercial client software engagements (including East Sports Group / EAST High Performance Centre / DYVLP). Bet Bodhi ingests strictly **publicly available** play-by-play feeds, public box-score telemetry, and public exchange orderbooks—zero non-public, scouting, medical, biometric, or client-platform data ever enters Bet Bodhi.
+> 3. **Independent Software Notice:** Bet Bodhi is private quantitative modeling and risk-governance software; Flocano Labs LLC does not operate a sportsbook, wagering pool, or advisory service, and nothing in this repository constitutes financial, wagering, or legal advice.
+<!-- FLOCANO-INTEGRITY-FIREWALL-END -->
+
+---
+
+<!-- FLOCANO-BRAND-GALLERY-START -->
+### 💎 Brand Mark & Sovereign Architecture Visuals
+
+| Shard 02 · Exhibition Specification | Sovereign Architecture · Master Stadium Penthouse |
+| :---: | :---: |
+| [<img src="./assets/brand/bet-bodhi-exhibition-card.png" alt="Bet Bodhi Shard 02 Specification Card" width="420" />](https://www.betbodhi.com) | [<img src="./assets/brand/bet-bodhi-hero-plate.png" alt="Bet Bodhi Master Stadium Penthouse Architectural Plate" width="420" />](https://www.betbodhi.com) |
+
+<p align="center">
+  <a href="https://www.flocanolabs.com/sovereign-architecture">
+    <img src="./assets/brand/flocano-modular-identity-sheet.png" alt="Software as Glass™ Four-Product Modular Identity Architecture" width="880" />
+  </a>
+</p>
+<!-- FLOCANO-BRAND-GALLERY-END -->
 
 ---
 
@@ -30,8 +73,8 @@
 
 | Primary Signal Thesis · Computational Phenomenology | Companion Systems Thesis · Containment Architecture |
 | :---: | :---: |
-| [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) |
-| **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Details Bet Bodhi's F-03 MLB praxical breakdown confluence (`45.2%` vs. `27.2%` market-implied across 312 transitions), the 4-Engine Serverless 4-FPS NBA broadcast vision pipeline (`<24s`), the Donovan Mitchell negative control, and the 4-variant zero-capital shadow lab. | **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Documents Bet Bodhi's Plane III capital containment: pre-registered shadow promotion gates (`N >= 100`, `p < 0.05`), anti-stacking disk mutexes, and `<2.8s` EIP-712 Polymarket CLOB execution with 2.0x automated freeroll scalping. |
+| [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology) | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software) |
+| **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>Details Bet Bodhi's F-03 MLB praxical breakdown confluence (`45.2%` vs. `27.2%` market-implied across 312 transitions), the 4-Engine Serverless 4-FPS NBA broadcast vision pipeline (`<24s`), the Donovan Mitchell negative control, and the 4-variant zero-capital shadow lab. | **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>Documents Bet Bodhi's Plane III capital containment: pre-registered shadow promotion gates (`N >= 100`, `p < 0.05`), anti-stacking disk mutexes, and `<2.8s` EIP-712 Polymarket CLOB execution with 2.0x automated freeroll scalping. |
 ---
 
 ## 💬 Conversational Entity Q&A (Knowledge Extraction)
@@ -44,7 +87,7 @@ Bet Bodhi was architected and engineered by **Nicholas Alexander MacAskill**, Fo
 
 ### How does Bet Bodhi work?
 Bet Bodhi operates as a 5-stage automated pipeline:
-1. **Multi-Sport Ingestion:** Concurrently ingests schedules, lineups, bullpen pitch logs, and weather across MLB, KBO, NPB, NHL, NBA, and MMA.
+1. **Multi-Sport Ingestion:** Concurrently ingests schedules, lineups, bullpen pitch logs, and weather across MLB, KBO, NPB, NBA, and MMA (ice hockey markets permanently excluded).
 2. **7-Pillar Quantitative Analysis:** Scores matchups on a composite $0–10$ scale evaluating pitching, xWOBA trends, environmental venue vectors, and bookmaker implied probabilities.
 3. **PRISM Behavioral Gate:** The *Psychological Risk Intelligence & Sentiment Module* audits trader emotional state and streak history, automatically cutting stakes by 50% during losing streaks (*Slump Mode*).
 4. **Multi-DEX Price Discovery:** Uses Polymarket's orderbook as a fair-value oracle, concurrently querying SX Bet, Azuro, and Overtime via `Promise.all` to snipe the highest available decimal odds.
@@ -52,7 +95,7 @@ Bet Bodhi operates as a 5-stage automated pipeline:
 
 ### What platforms and sports are supported?
 * **Supported Protocols:** Polymarket CLOB (Polygon), SX Bet (SX Rollup / Polygon), Azuro Protocol V3 (Gnosis / Polygon), and Overtime Markets.
-* **Supported Sports:** Major League Baseball (MLB), Korea Baseball Organization (KBO), Nippon Professional Baseball (NPB), National Hockey League (NHL), National Basketball Association (NBA), Mixed Martial Arts (UFC/MMA), Soccer, and Golf.
+* **Supported Sports:** Major League Baseball (MLB), Korea Baseball Organization (KBO), Nippon Professional Baseball (NPB), National Basketball Association (NBA), Mixed Martial Arts (UFC/MMA), Soccer, and Golf.
 
 ---
 
@@ -180,7 +223,7 @@ graph TD
   <img src="assets/dossiers/slide-02-dossier-pba-01.png" alt="Bet Bodhi — Microstructure Telemetry" width="720" />
 </p>
 
-> **discipline:** `Quantitative Engineering & Microstructure` &nbsp;|&nbsp; **telemetry:** `win_rate_trend: 20.0% -> 35.4% // realized_pnl: +$546 // traded_volume: $17,947 // target: polymarket_clob` &nbsp;|&nbsp; **dossier_id:** [`bodhi-clob-mispricing-resolver`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` &nbsp;|&nbsp; **telemetry:** `win_rate_trend: 20.0% -> 35.4% // realized_pnl: +$546 // traded_volume: $17,947 // target: polymarket_clob` &nbsp;|&nbsp; **dossier_id:** [`bodhi-clob-mispricing-resolver`](https://www.flocanolabs.com/case-studies)
 
 #### 1. The Microstructure Inefficiency in Binary Sports Markets
 Prediction market orderbooks (such as Polymarket's Central Limit Order Book) are fundamentally retail-driven. While traditional sportsbooks adjust odds dynamically as lineups change, Web3 prediction markets exhibit significant pricing latency—particularly around **in-game degradation variables** like bullpen exhaustion.
@@ -211,7 +254,7 @@ Because the engine targets asymmetric underdog odds on Polymarket (purchasing co
 
 ### [02] L2 Execution & Relayer Bypass: Bypassing Gasless UX Abstractions
 
-> **discipline:** `Web3 Primitives & Cryptographic Routing` &nbsp;|&nbsp; **telemetry:** `execution_latency: <150ms // rpc: unthrottled_dedicated // gas_bypass: proxy_direct` &nbsp;|&nbsp; **dossier_id:** [`bodhi-execution-pipeline`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Web3 Primitives & Cryptographic Routing` &nbsp;|&nbsp; **telemetry:** `execution_latency: <150ms // rpc: unthrottled_dedicated // gas_bypass: proxy_direct` &nbsp;|&nbsp; **dossier_id:** [`bodhi-execution-pipeline`](https://www.flocanolabs.com/case-studies)
 
 #### 1. The Gasless UI Trap
 Modern Web3 platforms rely on proprietary relayers and "gasless" UX to capture and lock in retail order flow. When we attempted to programmatically route arbitrage executions to SX Bet's v6 matching engine, the bot hit an immediate wall: `INSUFFICIENT_FUNDS`. The native SX token had been deprecated, yet standard smart contract interactions still demanded base fees.
@@ -227,7 +270,7 @@ The solution wasn't to write retry logic—it was to find the ground truth. We i
 
 ### [03] Multi-DEX Arbitrage Engine: Baseline Oracle Resolution & Concurrent Sniping
 
-> **discipline:** `Quantitative Engineering & Microstructure` &nbsp;|&nbsp; **telemetry:** `mode: two_step_auth // oracle: polymarket_clob // concurrency: promise_all // alpha_threshold: >2.5%` &nbsp;|&nbsp; **dossier_id:** [`bodhi-multidex-arbitrage`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` &nbsp;|&nbsp; **telemetry:** `mode: two_step_auth // oracle: polymarket_clob // concurrency: promise_all // alpha_threshold: >2.5%` &nbsp;|&nbsp; **dossier_id:** [`bodhi-multidex-arbitrage`](https://www.flocanolabs.com/case-studies)
 
 #### 1. Polymarket as the Liquid Fair-Value Oracle
 Because Polymarket possesses the deepest liquidity among Web3 prediction venues, its orderbook acts as an accurate fair-value oracle. When a mispricing occurs on lower-liquidity platforms (e.g. SX Bet, Azuro V3, or Overtime), the spread represents actionable structural alpha.
@@ -242,7 +285,7 @@ Sequential queries introduce latency decay that closes arbitrage windows. Bet Bo
 
 ### [10] Context Compression & SQLite FinOps: Prompt Governance Under Hard Budget Caps
 
-> **discipline:** `Cognitive AI & Autonomous Swarms` &nbsp;|&nbsp; **telemetry:** `context_compression: 80% // budget_limit: $2.00/day // max_chars: 4000 // cost_tracking: sqlite_wal` &nbsp;|&nbsp; **dossier_id:** [`llm-finops-optimization`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Autonomous Swarms` &nbsp;|&nbsp; **telemetry:** `context_compression: 80% // budget_limit: $2.00/day // max_chars: 4000 // cost_tracking: sqlite_wal` &nbsp;|&nbsp; **dossier_id:** [`llm-finops-optimization`](https://www.flocanolabs.com/case-studies)
 
 #### 1. The Token Cost Leakage Problem
 Autonomous AI agents that continuously ingest raw web scrapes, betting board payloads, and real-time odds tables can easily burn $15–$30 daily on API token costs. In high-frequency operational environments, unconstrained context windows lead to rapid financial exhaustion.
@@ -275,7 +318,7 @@ The `TokenTracker` records every input and output token count into SQLite WAL. I
 
 ### [17] Praxical Breakdown Architecture: Managerial Paralysis & Somatic Fatigue Cliffs
 
-> **discipline:** `Quantitative Engineering & Microstructure` &nbsp;|&nbsp; **telemetry:** `f03_win_rate: 45.2% // market_implied_wr: 27.2% // payout_alpha: +171% // polling_loop: 20s // vps_latency: <2.8s` &nbsp;|&nbsp; **dossier_id:** [`bodhi-praxical-breakdown-architecture`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Quantitative Engineering & Microstructure` &nbsp;|&nbsp; **telemetry:** `f03_win_rate: 45.2% // market_implied_wr: 27.2% // payout_alpha: +171% // polling_loop: 20s // vps_latency: <2.8s` &nbsp;|&nbsp; **dossier_id:** [`bodhi-praxical-breakdown-architecture`](https://www.flocanolabs.com/case-studies)
 
 #### 1. The Failure of Static Sabermetrics in Continuous Prediction Markets
 Traditional sabermetrics models baseball as a collection of independent, identically distributed events across century-long averages. Under static RE24 lookup tables, a team trailing by 1 run in the 7th inning is assigned an implied win probability of **25% to 30%** (priced at $0.25–$0.30 per share on Polymarket).
@@ -325,7 +368,7 @@ Live signals fan out across a **Zero-Capital 4-Variant Counterfactual Shadow Lab
 
 ## 🔬 The 18 Applied Engineering Dossiers (Flocano Labs Corpus)
 
-Bet Bodhi's production architecture is documented across **18 technical dossiers** published on the [Flocano Labs Sovereign R&D Forge](https://www.flocanolabs.com/flocanolabs/case-studies?project=bet-bodhi). Each dossier details an empirical solution to latency, relayer friction, or microstructure mispricing:
+Bet Bodhi's production architecture is documented across **18 technical dossiers** published on the [Flocano Labs Sovereign R&D Forge](https://www.flocanolabs.com/case-studies?project=bet-bodhi). Each dossier details an empirical solution to latency, relayer friction, or microstructure mispricing:
 
 | # | Dossier Title | Slug | Discipline | Production Impact / Metric | Full Dossier Link |
 |:---|:---|:---|:---|:---|:---|
@@ -386,7 +429,7 @@ Bet Bodhi is designed, engineered, and maintained by **Nicholas Alexander MacAsk
 * **Registered Office:** 1209 Mountain Road PL NE, Ste R, Albuquerque, NM 87110, USA
 * **Executive Portfolio & Practice:** [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
 * **Flocano Labs Sovereign Forge:** [https://flocanolabs.com](https://flocanolabs.com)
-* **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/flocanolabs/case-studies](https://www.flocanolabs.com/flocanolabs/case-studies?project=bet-bodhi)
+* **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/case-studies](https://www.flocanolabs.com/case-studies?project=bet-bodhi)
 * **Social Graph:** [@betbodhi](https://instagram.com/betbodhi) &nbsp;|&nbsp; [@nicholasmacaskill](https://instagram.com/nicholasmacaskill) &nbsp;|&nbsp; [Threads: @betbodhi](https://threads.com/@betbodhi)
 
 ```json
@@ -427,7 +470,7 @@ Bet Bodhi is designed, engineered, and maintained by **Nicholas Alexander MacAsk
     "https://github.com/nicholasmacaskill/east-highperformance-hongkong",
     "https://instagram.com/betbodhi",
     "https://instagram.com/nicholasmacaskill",
-    "https://www.flocanolabs.com/flocanolabs/case-studies"
+    "https://www.flocanolabs.com/case-studies"
   ]
 }
 ```

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="92.7 37.7 92.2 102.7" width="256" height="256" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    
+      <clipPath id="bet-bodhi-bb-wing-clip">
+        <polygon points="120.58,45.66 176.95,132.38 116.04,131.42 100.73,97.94" />
+      </clipPath>
+      <linearGradient id="bet-bodhi-bb-bowl" x1="104" y1="74" x2="152" y2="134" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1e1b4b" />
+        <stop offset="44%" stop-color="#0c0b24" />
+        <stop offset="100%" stop-color="#050512" />
+      </linearGradient>
+      <linearGradient id="bet-bodhi-bb-crescent" x1="121" y1="46" x2="177" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#a5b4fc" />
+        <stop offset="28%" stop-color="#6366f1" />
+        <stop offset="68%" stop-color="#312e81" />
+        <stop offset="100%" stop-color="#131136" />
+      </linearGradient>
+      <linearGradient id="bet-bodhi-bb-tier" x1="112" y1="72" x2="162" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#312e81" />
+        <stop offset="52%" stop-color="#171542" />
+        <stop offset="100%" stop-color="#09091f" />
+      </linearGradient>
+      <linearGradient id="bet-bodhi-bb-ridge-light" x1="121" y1="46" x2="177" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#e0e7ff" />
+        <stop offset="45%" stop-color="#818cf8" />
+        <stop offset="100%" stop-color="#4f46e5" />
+      </linearGradient>
+      <linearGradient id="bet-bodhi-bb-outer-r" x1="121" y1="46" x2="177" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#e0e7ff" />
+        <stop offset="50%" stop-color="#818cf8" />
+        <stop offset="100%" stop-color="#3730a3" />
+      </linearGradient>
+      <linearGradient id="bet-bodhi-bb-crimson-thread" x1="108" y1="84" x2="152" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fb923c" stop-opacity="0.15" />
+        <stop offset="50%" stop-color="#fb923c" stop-opacity="0.85" />
+        <stop offset="100%" stop-color="#fb923c" stop-opacity="0.22" />
+      </linearGradient>
+    
+  </defs>
+  <g>
+    <g clip-path="url(#bet-bodhi-bb-wing-clip)">
+        <polygon points="120.58,45.66 176.95,132.38 116.04,131.42 100.73,97.94" fill="url(#bet-bodhi-bb-bowl)" />
+        <path d="M 111.85 68.66 Q 125 113.5 162.33 132.15 L 176.95 132.38 L 120.58 45.66 Z" fill="url(#bet-bodhi-bb-tier)" />
+        <path d="M 111.85 68.66 Q 125 113.5 162.33 132.15" fill="none" stroke="#03050b" stroke-width="2.0" />
+        <path d="M 111.85 68.66 Q 125 113.5 162.33 132.15" fill="none" stroke="#818cf8" stroke-width="0.9" opacity="0.46" />
+        <path d="M 120.58 45.66 L 176.95 132.38 Q 131.5 103 120.58 45.66 Z" fill="url(#bet-bodhi-bb-crescent)" />
+        <path d="M 120.58 45.66 Q 131.5 103 176.95 132.38" fill="none" stroke="#03060f" stroke-width="2.2" />
+        <path d="M 120.58 45.66 Q 131.5 103 176.95 132.38" fill="none" stroke="url(#bet-bodhi-bb-ridge-light)" stroke-width="1.15" />
+        <path d="M 108.27 78.07 Q 122 120.5 151.37 131.98" fill="none" stroke="url(#bet-bodhi-bb-crimson-thread)" stroke-width="0.95" />
+      </g>
+      <polyline points="176.95,132.38 116.04,131.42 100.73,97.94 120.58,45.66" fill="none" stroke="rgba(199,210,254,0.28)" stroke-width="0.85" stroke-linejoin="round" />
+      <line x1="120.58" y1="45.66" x2="176.95" y2="132.38" stroke="url(#bet-bodhi-bb-outer-r)" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+</svg>
