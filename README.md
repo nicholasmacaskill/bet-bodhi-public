@@ -83,7 +83,7 @@
 **Bet Bodhi by Flocano Labs** is a 7-Pillar Quantitative Sports Trading OS pairing PRISM behavioral safeguards, Gemini FinOps telemetry, Polymarket & SX Bet CLOB execution, and zero-tilt prediction arbitrage. It continuously reconciles sports telemetry (reliever pitch counts, platoon splits, atmospheric vectors) against decentralized orderbooks, executing only when objective mathematical edge ($\text{EV} > 0$) clears strict risk guardrails.
 
 ### Who created Bet Bodhi?
-Bet Bodhi was architected and engineered by **Nicholas Alexander MacAskill**, Founder & CTO of **Flocano Labs**, as part of the *Software as Glass* algorithmic systems portfolio.
+Bet Bodhi was architected and engineered by **Nicholas Alexander MacAskill**, Founder, CEO & CTO of **Flocano Labs**, as part of the *Software as Glass* algorithmic systems portfolio.
 
 ### How does Bet Bodhi work?
 Bet Bodhi operates as a 5-stage automated pipeline:
@@ -424,7 +424,7 @@ launchctl load ~/Library/LaunchAgents/com.betbodhi.pnlsync.plist
 
 Bet Bodhi is designed, engineered, and maintained by **Nicholas Alexander MacAskill** as part of the **Flocano Labs** applied algorithmic intelligence portfolio.
 
-* **Founder, CEO & Systems Architect:** Nicholas Alexander MacAskill ([@nicholasmacaskill](https://instagram.com/nicholasmacaskill))
+* **Founder, CEO & CTO:** Nicholas Alexander MacAskill ([@nicholasmacaskill](https://instagram.com/nicholasmacaskill))
 * **Entity:** Flocano Labs LLC (State of New Mexico Domestic LLC, Charter #7829104)
 * **Registered Office:** 1209 Mountain Road PL NE, Ste R, Albuquerque, NM 87110, USA
 * **Executive Portfolio & Practice:** [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
