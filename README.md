@@ -43,12 +43,12 @@
 ---
 
 <!-- FLOCANO-INTEGRITY-FIREWALL-START -->
-### 🛡️ Integrity Firewall, Zero-Hockey Exclusion & Legal Separation
+### 🛡️ Integrity Firewall, Conflict-of-Interest & Legal Separation
 
-> **Strict Conflict-of-Interest & Data-Wall Policy:**
-> 1. **Hard Exclusion of Ice Hockey & Affiliated Sports:** Bet Bodhi permanently excludes **all ice hockey markets** (NHL, AHL, CHL, NCAA, IIHF, collegiate, junior, and international hockey) as well as any sport, league, or competition in which the founder, immediate family members, affiliated personnel, or commercial software clients hold an athletic, coaching, scouting, recruiting, training, or advisory role. Zero capital is deployed on ice hockey and all hockey execution routes are permanently disabled.
-> 2. **Strict Corporate & Data-Wall Separation (Zero MNPI):** Bet Bodhi is an independent quantitative software project owned solely by **Flocano Labs LLC** (New Mexico Domestic LLC, Charter #7829104). It is legally, operationally, and architecturally separated from all third-party athletic organizations, training academies, family affiliations, and commercial client software engagements (including East Sports Group / EAST High Performance Centre / DYVLP). Bet Bodhi ingests strictly **publicly available** play-by-play feeds, public box-score telemetry, and public exchange orderbooks—zero non-public, scouting, medical, biometric, or client-platform data ever enters Bet Bodhi.
-> 3. **Independent Software Notice:** Bet Bodhi is private quantitative modeling and risk-governance software; Flocano Labs LLC does not operate a sportsbook, wagering pool, or advisory service, and nothing in this repository constitutes financial, wagering, or legal advice.
+> **Broad Market Exclusion & Independent Entity Data-Wall Policy:**
+> 1. **Broad Exclusion of Contracted Sports Markets:** Outside of Bet Bodhi, Flocano Labs LLC contracts to build software and infrastructure for external sports and athletic organizations. As a strict conflict-of-interest policy, Bet Bodhi does **not** participate in betting, trading, wagering, or market execution in any sport, league, division, or competition associated with commercial client engagements, contracting relationships, or restricted leagues—including all ice hockey markets and any other sports vertical in which the company holds an active or prior engineering, consulting, or platform relationship.
+> 2. **Legal, Operational & Data-Wall Separation (Zero MNPI):** Bet Bodhi is an independent quantitative software system owned solely by **Flocano Labs LLC** (New Mexico Domestic LLC, Charter #7829104). It operates behind a strict legal, corporate, and technical data firewall completely separated from all external commercial software contracts, client platforms, and third-party sports organizations. Bet Bodhi ingests strictly **publicly available** play-by-play telemetry, public box-score feeds, and public exchange orderbooks—zero non-public, proprietary, scouting, biometric, medical, or client-system data ever enters Bet Bodhi.
+> 3. **Independent Software & Non-Solicitation Notice:** Bet Bodhi is private quantitative research and execution-governance software. Flocano Labs LLC does not operate a sportsbook, wagering pool, or advisory service, accepts no third-party wagers or client deposits for sports betting, and makes no offer or solicitation. Nothing in this repository constitutes financial, wagering, or legal advice.
 <!-- FLOCANO-INTEGRITY-FIREWALL-END -->
 
 ---
