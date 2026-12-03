@@ -20,7 +20,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Network: Polygon](https://img.shields.io/badge/Network-Polygon-8247E5)](https://polygon.technology/)
-[![Contracts: Solidity](https://img.shields.io/badge/Contracts-Solidity%200.8.20-363636)](https://soliditylang.org/)
+[![Contracts: Solidity](https://img.shields.io/badge/Contracts-Solidity%200.8.24-363636)](https://soliditylang.org/)
 [![TypeScript: 5.x](https://img.shields.io/badge/TypeScript-5.x-blue)](https://www.typescriptlang.org/)
 [![Node: v20+](https://img.shields.io/badge/Node-v20+-green)](https://nodejs.org/)
 
@@ -127,7 +127,7 @@ The following ground-truth metrics are verified across 5,107 historical MLB game
 
 ## 🛠️ Unified Technology Stack
 
-`7-Pillar Quantitative Matrix` • `@polymarket/clob-client` • `@sx-bet/sportx-js` • `Azuro Protocol V3` • `Azuro GraphQL Subgraph` • `EIP-712 Permit Signatures` • `Polymarket CTF Exchange` • `TokenTransferProxy Bypass` • `Polygon PoS (Chain ID 137)` • `SX Rollup (Chain ID 4162)` • `Arbitrum Nitro RPC` • `Dedicated Unthrottled RPC Mesh` • `SQLite WAL (bodhi.db)` • `macOS launchd Daemons` • `Gemini 2.0 Flash FinOps` • `80% Context Compression` • `Hard $2.00/day Token Budget Lock` • `Telegram Sentinel Bot API` • `PRISM Behavioral Guard` • `Slump Mode Stake Throttling (-50%)` • `Kelly Sizing Invariant` • `Zero-Tilt Psychological Gate` • `MLB Stats API v1.1 Live Feed` • `5,107 Historical Game Replay Engine` • `Zero-Lookahead Temporal Index` • `High-Conviction Underdog Sniper ($0.25–$0.40)` • `Shallow On-Chain USDC.e Sync (<5s)` • `Macro Regime Drift Telemetry` • `MultiDexRouter Aggregator` • `Promise.all Concurrent Discovery` • `BodhiArbitrageRouter.sol` • `Solidity 0.8.20` • `Hardhat` • `Ethers.js v6` • `TypeScript 5.x` • `Node.js v20+` • `Dublin VPS Relayer Proxy` • `Praxical Breakdown Engine v1.2` • `Somatic Fatigue Cliff Monitoring (Pitch 88+)` • `F-03 Confluence Gate` • `Single-Position Anti-Stacking Mutex` • `Zero Cloud Infrastructure Cost` • `Flocano Labs Sovereign R&D Forge`
+`7-Pillar Quantitative Matrix` • `@polymarket/clob-client` • `@sx-bet/sportx-js` • `Azuro Protocol V3` • `Azuro GraphQL Subgraph` • `EIP-712 Permit Signatures` • `Polymarket CTF Exchange` • `TokenTransferProxy Bypass` • `Polygon PoS (Chain ID 137)` • `SX Rollup (Chain ID 4162)` • `Arbitrum Nitro RPC` • `Dedicated Unthrottled RPC Mesh` • `SQLite WAL (bodhi.db)` • `macOS launchd Daemons` • `Gemini 2.0 Flash FinOps` • `80% Context Compression` • `Hard Daily Token Budget Lock` • `Telegram Sentinel Bot API` • `PRISM Behavioral Guard` • `PRISM Adaptive Slump Stake Throttling` • `Kelly Sizing Invariant` • `Zero-Tilt Psychological Gate` • `MLB Stats API v1.1 Live Feed` • `5,107 Historical Game Replay Engine` • `Zero-Lookahead Temporal Index` • `High-Conviction Underdog Calibration` • `Shallow On-Chain USDC.e Sync (<5s)` • `Macro Regime Drift Telemetry` • `MultiDexRouter Aggregator` • `Promise.all Concurrent Discovery` • `BodhiArbitrageRouter.sol` • `Solidity 0.8.24` • `Hardhat` • `Ethers.js v6` • `TypeScript 5.x` • `Node.js v20+` • `Dedicated Regional Edge Relayer` • `Praxical Breakdown Engine v1.2` • `Somatic Fatigue Cliff Monitoring` • `F-03 Confluence Gate` • `Single-Position Anti-Stacking Mutex` • `Zero Cloud Infrastructure Cost` • `Flocano Labs Sovereign R&D Forge`
 
 ---
 
