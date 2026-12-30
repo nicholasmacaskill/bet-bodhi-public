@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference Bet Bodhi's cryptographic settlement conservation, replay idempotency, or broadcast-clock monotonicity invariants, please cite the archival preprint below."
+type: software
+title: "Bet Bodhi — Public Cryptographic Settlement & Kinematic Gating Verification Suite"
+authors:
+  - family-names: "MacAskill"
+    given-names: "Nicholas Alexander"
+    orcid: "https://orcid.org/0009-0009-2014-7433"
+    affiliation: "Flocano Labs LLC"
+repository-code: "https://github.com/nicholasmacaskill/bet-bodhi-public"
+url: "https://www.betbodhi.com"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Bounded Agency: Containing Probabilistic Software Across Six Production Systems"
+  authors:
+    - family-names: "MacAskill"
+      given-names: "Nicholas Alexander"
+      orcid: "https://orcid.org/0009-0009-2014-7433"
+  year: 2026
+  doi: "10.5281/zenodo.25813033"
+  url: "https://doi.org/10.5281/zenodo.25813033"

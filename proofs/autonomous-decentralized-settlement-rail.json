@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "dossierId": "autonomous-decentralized-settlement-rail",
+  "provenanceTier": [
+    "HOSTILE_CHAOS_SIMULATION",
+    "CRYPTOGRAPHIC_PRE_REGISTRATION"
+  ],
+  "githubRepository": "nicholasmacaskill/bet-bodhi-public",
+  "githubRunId": "52837339623",
+  "githubRunUrl": "https://github.com/nicholasmacaskill/bet-bodhi-public/actions/runs/52837339623",
+  "commitSha": "03e3b44ff036216515426216156e47e9e63cd398",
+  "runnerOs": "linux-x64 (Linux)",
+  "nodeVersion": "v22.24.0",
+  "timestampUtc": "2026-12-30T20:50:24.395Z",
+  "externalInputs": [
+    {
+      "kind": "ephemeral-ed25519-sandbox-keypair",
+      "walletMode": "SANDBOX_PROOF_WALLET",
+      "payloadsSigned": 1000
+    },
+    {
+      "kind": "concurrent-clob-replay-harness",
+      "uniqueFills": 100,
+      "injectedDuplicateReplays": 20
+    },
+    {
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
+      "reachable": true,
+      "eventsObserved": 6,
+      "payloadSha256": "bbf6e3064e1e0b89d527ec2362c7f0373f2654fdfda023a35f8ff6f1b754f0bd"
+    }
+  ],
+  "metrics": {
+    "ed25519SignP50Ms": 0.0334,
+    "ed25519SignP99Ms": 0.0627,
+    "validSignaturesVerified": "1000/1000 (100.0%)",
+    "tamperedPayloadsRejected": "1000/1000 (100.0%)",
+    "redPhaseUnhardenedReplayDriftCents": 9000,
+    "greenPhaseHardenedLedgerDriftCents": 0,
+    "duplicateReplaysBlocked": "20/20",
+    "elapsedMs": 611.93
+  },
+  "observedFailureBoundaries": [
+    "Zero-wallet OpSec: This CI witness signs payloads with an ephemeral runtime Ed25519 keypair (SANDBOX_PROOF_WALLET) rather than a live funded wallet to prevent bankroll deanonymization and copy-trading exposure.",
+    "Local signing latency (<0.1ms) excludes public RPC mempool congestion, Solana validator slot-leader drops, and Polygon gas spikes, which dominate end-to-end on-chain confirmation tails."
+  ],
+  "reproduceCommand": "git clone https://github.com/nicholasmacaskill/bet-bodhi-public.git && cd bet-bodhi-public/verification && node suite-3a-settlement-and-kinematic-invariants.mjs",
+  "receiptSha256": "b5f8b61b762eb2dc6bcb610f69f290b38158ce9902a49381a8ffe727f911d5f2"
+}
