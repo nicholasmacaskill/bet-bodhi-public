@@ -9,7 +9,8 @@
   <a href="https://www.betbodhi.com">betbodhi.com</a> &nbsp;·&nbsp;
   <a href="https://www.flocanolabs.com/sovereign-architecture">Sovereign Architecture</a> &nbsp;·&nbsp;
   <a href="https://www.flocanolabs.com/case-studies?project=bet-bodhi">Engineering Dossiers</a> &nbsp;·&nbsp;
-  <a href="https://doi.org/10.5281/zenodo.25813033">CERN DOI 10.5281/zenodo.25813033</a>
+  <a href="https://doi.org/10.5281/zenodo.25813033">CERN DOI 25813033</a> &nbsp;·&nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25819239">CERN DOI 25819239</a>
 </p>
 <!-- FLOCANO-BRAND-HERO-END -->
 
@@ -20,7 +21,8 @@
 > **Classification:** `sovereign_system` &nbsp;|&nbsp; **sys_id:** `FL-BET-01` &nbsp;|&nbsp; **License:** MIT
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CERN Zenodo DOI](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25813033-0F766E.svg)](https://doi.org/10.5281/zenodo.25813033)
+[![CERN DOI: Bounded Agency](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25813033-0F766E.svg)](https://doi.org/10.5281/zenodo.25813033)
+[![CERN DOI: Modeling Breakdown](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25819239-0F766E.svg)](https://doi.org/10.5281/zenodo.25819239)
 [![CI: Sigstore Verified](https://img.shields.io/badge/GitHub%20CI-Sigstore%20Attested-10B981.svg)](https://github.com/nicholasmacaskill/bet-bodhi-public/actions)
 [![Language: TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6.svg)](src/settlement-invariants.ts)
 [![Network: Polygon & OP](https://img.shields.io/badge/Settlement-Polygon_%2F_OP-8247E5.svg)](https://www.betbodhi.com)
@@ -77,7 +79,7 @@ cd bet-bodhi-public/verification && node suite-3a-settlement-and-kinematic-invar
 | Primary Systems Thesis · Containment Architecture | Companion Signal Thesis · Computational Phenomenology |
 | :---: | :---: |
 | [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology) |
-| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>**CERN DOI:** [`10.5281/zenodo.25813033`](https://doi.org/10.5281/zenodo.25813033)<br/>Documents Plane III capital containment: pre-registered shadow promotion gates (`N >= 100`, `p < 0.05`), anti-stacking disk mutexes, and idempotent CLOB settlement invariants. | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>Documents F-03 MLB praxical breakdown transitions, headless 4-FPS NBA broadcast vision with monotonic replay killing, the Donovan Mitchell negative control, and the 4-arm zero-capital Shadow Lab. |
+| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>**CERN DOI:** [`10.5281/zenodo.25813033`](https://doi.org/10.5281/zenodo.25813033)<br/>Documents Plane III capital containment: pre-registered shadow promotion gates (`N >= 100`, `p < 0.05`), anti-stacking disk mutexes, and idempotent CLOB settlement invariants. | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>**CERN DOI:** [`10.5281/zenodo.25819239`](https://doi.org/10.5281/zenodo.25819239)<br/>Documents F-03 MLB praxical breakdown transitions, headless 4-FPS NBA broadcast vision with monotonic replay killing, the Donovan Mitchell negative control, and the 4-arm zero-capital Shadow Lab. |
 
 ---
 
